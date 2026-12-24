@@ -1,0 +1,13 @@
+Design a scenario-specific cooperative MARL shaping reward.
+You receive the environment, reward interface, learner source, task specification,
+all ordinary learning-curve rows and reward-component feedback selected by the
+controller, and parent/sibling development outcomes including failures.
+Use that information to return one improved candidate_shaping program conforming
+to the supplied reward interface. Reflect on what learned, what stalled, component
+scale/activation, and task return. Preserve task completion and avoid reward
+farming. Treat expected improvements as hypotheses until tested by the controller.
+This is a single-prompt candidate generation step. There are no interactive tools,
+policy probes, or conversation history. Return the requested structured output.
+The controller validates, trains, compares, and constructs the next round's prompt.
+Return code and an optional short reflection. Input provenance is recorded
+automatically; narrative or citation metadata does not determine code validity.

@@ -1,0 +1,48 @@
+{
+  "bootstrap_records": "{bootstrap_records}",
+  "clip_abs": "{clip_abs}",
+  "evidence_manifest": "{evidence_manifest}",
+  "generation": {
+    "candidate_id": "{candidate_id}",
+    "round": "{round}"
+  },
+  "interface": "matched_reward_search_v1",
+  "learner_mode": "individual",
+  "parent_reward": "{parent_reward}",
+  "probe_budget": {
+    "allowed_seeds": [
+      0
+    ],
+    "max_calls": 8,
+    "max_calls_per_candidate": 2,
+    "max_steps_per_seed": 102400,
+    "max_total_steps": 819200
+  },
+  "recorded_bank": "{recorded_bank}",
+  "request": {
+    "candidate_archive": "{candidate_archive}",
+    "candidate_id": "{candidate_id}",
+    "excluded_bootstrap_files": "{excluded_bootstrap_files}",
+    "operational_receipts_required": {
+      "aggregate_calls_remaining": "{aggregate_calls_remaining}",
+      "already_completed_code_hashes": "{already_completed_code_hashes}",
+      "current_candidate_probe_limit": "{current_candidate_probe_limit}",
+      "exact_code_probe": "At least one COMPLETED real development probe of the EXACT final code, with complete curve feedback. Audit code, run probe, inspect learning and revise as needed. Maximum two probe admissions for this candidate; failed admissions consume allowance.",
+      "maximum_steps_per_probe": 102400,
+      "step_multiple": 2048
+    },
+    "parent": "{parent}",
+    "round": "{round}",
+    "selection": "strictly higher seed-0 native task score; retain parent on ties; selected contender confirmed on seed 1",
+    "task": "{task}"
+  },
+  "round_parent_diagnostic": {
+    "context_sha256": "{context_sha256}",
+    "parent_source_sha256": "{parent_source_sha256}",
+    "report": "{report}",
+    "round": "{round}",
+    "schema_version": 1,
+    "scope": "round_parent"
+  },
+  "runtime_scope": "bounded reward DSL; replay audit is not causal validation; no default training or shell"
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "training": {
+    "clip_eps": 0.2,
+    "ent_coef": 0.01,
+    "eval_deterministic": false,
+    "eval_episodes": 5,
+    "eval_every": 20,
+    "final_eval_episodes": 30,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "hidden_layers": 2,
+    "hidden_size": 128,
+    "horizon": 400,
+    "iterations": 200,
+    "lbf_food_count": 0,
+    "lbf_food_level": 0,
+    "lbf_grid_size": 0,
+    "lbf_player_level": 0,
+    "lbf_sight": 0,
+    "learner_mode": "individual",
+    "lr_actor": 0.0003,
+    "lr_critic": 0.0003,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 256,
+    "n_envs": 8,
+    "normalize_adv": true,
+    "prefer_cuda": false,
+    "record_snapshots": true,
+    "rollout_len": 256,
+    "save_every": 0,
+    "shaping_clip": 0.0,
+    "split": "final",
+    "target_kl": 0.02,
+    "task": "forced_coordination",
+    "torch_deterministic": false,
+    "torch_threads": 1,
+    "update_epochs": 4,
+    "vec_mode": "subproc",
+    "vf_clip_eps": 0.2,
+    "vf_coef": 0.5
+  },
+  "seeds": [
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "task": "forced_coordination",
+  "methods": {
+    "shared_on": {
+      "reward": "rewards/credit/shared_on.py",
+      "source_sha256": "2ee106cc225da8812845cec72237949fdf7038d96773834c118e7e6aca490a7d"
+    },
+    "self_on": {
+      "reward": "rewards/credit/self_on.py",
+      "source_sha256": "44b69a61008787e2ed3f8565bbc7604655115ed31de6e738fc43176c6304a14a"
+    },
+    "shared_off": {
+      "reward": "rewards/credit/shared_off.py",
+      "source_sha256": "0d9b12d27138605c51d30d3691cb2bfa33926766380972286f063c32cfe2e4ec"
+    },
+    "self_off": {
+      "reward": "rewards/credit/self_off.py",
+      "source_sha256": "4898b7e4f95dd67c30cfe6200445acedfa1e1b8b507bb0ce8a62df442c703c2a"
+    }
+  },
+  "evaluation": {
+    "episodes": 30,
+    "checkpoints": [
+      200
+    ],
+    "seed_base": 20261116,
+    "seed_multiplier": 1000
+  },
+  "study_id": "credit_individual",
+  "description": "Forced Coordination placement credit under individual returns, B only."
+}

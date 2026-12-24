@@ -1,0 +1,25 @@
+task,condition,quantity,mean,sd,sd_across,programs,seeds_per_program,budget,episodes_per_policy
+Forced Coordination,Agent with module,invalid_cooking_starts,0.3044444444444444,0.054194437325587555,search means,3,10,B,30
+Forced Coordination,Agent with module,invalid_deliveries,0.2111111111111111,0.038634085890474915,search means,3,10,B,30
+Forced Coordination,Agent with module,invalid_soup_pickups,0.22999999999999998,0.046666666666666655,search means,3,10,B,30
+Forced Coordination,Agent with module,valid_cooking_starts,5.257777777777778,0.86104802636305,search means,3,10,B,30
+Forced Coordination,Agent with module,valid_deliveries,4.631111111111111,0.7658715683841901,search means,3,10,B,30
+Forced Coordination,Agent with module,valid_soup_pickups,4.674444444444444,0.7823918692298875,search means,3,10,B,30
+Forced Coordination,Agent without module,invalid_cooking_starts,0.3055555555555556,0.12482580454970633,search means,3,10,B,30
+Forced Coordination,Agent without module,invalid_deliveries,0.21666666666666665,0.08089774066341064,search means,3,10,B,30
+Forced Coordination,Agent without module,invalid_soup_pickups,0.24,0.09451631252505217,search means,3,10,B,30
+Forced Coordination,Agent without module,valid_cooking_starts,4.908888888888889,0.6395165998482617,search means,3,10,B,30
+Forced Coordination,Agent without module,valid_deliveries,4.33,0.7092092623321963,search means,3,10,B,30
+Forced Coordination,Agent without module,valid_soup_pickups,4.363333333333333,0.7321429732868667,search means,3,10,B,30
+Forced Coordination,Eureka pattern,invalid_cooking_starts,0.5677777777777778,0.319484538546657,search means,3,10,B,30
+Forced Coordination,Eureka pattern,invalid_deliveries,0.41777777777777775,0.26521130638989926,search means,3,10,B,30
+Forced Coordination,Eureka pattern,invalid_soup_pickups,0.4444444444444444,0.2783749137271399,search means,3,10,B,30
+Forced Coordination,Eureka pattern,valid_cooking_starts,3.577777777777778,0.9041406806301605,search means,3,10,B,30
+Forced Coordination,Eureka pattern,valid_deliveries,3.0588888888888888,0.6867340851477403,search means,3,10,B,30
+Forced Coordination,Eureka pattern,valid_soup_pickups,3.1011111111111114,0.6973786898357571,search means,3,10,B,30
+Forced Coordination,Manual,invalid_cooking_starts,1.73,1.1094932666050639,policy seeds,1,10,B,30
+Forced Coordination,Manual,invalid_deliveries,1.3766666666666667,0.9441241286877325,policy seeds,1,10,B,30
+Forced Coordination,Manual,invalid_soup_pickups,1.5233333333333334,1.0125203854067322,policy seeds,1,10,B,30
+Forced Coordination,Manual,valid_cooking_starts,2.8866666666666667,2.102391348611397,policy seeds,1,10,B,30
+Forced Coordination,Manual,valid_deliveries,2.5833333333333335,1.9731062181616448,policy seeds,1,10,B,30
+Forced Coordination,Manual,valid_soup_pickups,2.62,1.974916782119261,policy seeds,1,10,B,30

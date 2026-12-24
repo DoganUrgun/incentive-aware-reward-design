@@ -1,0 +1,35 @@
+{
+  "format": {
+    "name": "StaticCodeOutput",
+    "schema": {
+      "additionalProperties": false,
+      "description": "Only code is scientifically required; optional reflection may be null.",
+      "properties": {
+        "code": {
+          "minLength": 1,
+          "title": "Code",
+          "type": "string"
+        },
+        "reflection": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reflection"
+        }
+      },
+      "required": [
+        "code",
+        "reflection"
+      ],
+      "title": "_StaticCodeOutput",
+      "type": "object"
+    },
+    "strict": true,
+    "type": "json_schema"
+  }
+}

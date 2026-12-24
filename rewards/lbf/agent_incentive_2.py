@@ -1,0 +1,18 @@
+def candidate_shaping(features, n_agents):
+    z = np.zeros(n_agents)
+    before = features.get("potential_before", z)
+    after = features.get("potential_after", z)
+    collected = features.get("food_collected", z)
+    base = np.where(collected > 0, z, 0.99 * after - before)
+    target = features.get("joint_target_id_before", z)
+    d0 = features.get("food_0_distance_before", z) - features.get("food_0_distance_after", z)
+    d1 = features.get("food_1_distance_before", z) - features.get("food_1_distance_after", z)
+    d2 = features.get("food_2_distance_before", z) - features.get("food_2_distance_after", z)
+    progress = np.where(target == 0, d0, np.where(target == 1, d1, np.where(target == 2, d2, z)))
+    progress = np.where(collected > 0, z, progress)
+    successful = features.get("event_successful_load", z)
+    blocked = features.get("blocked_move", z)
+    invalid = features.get("invalid_load", z)
+    distance = features.get("nearest_food_distance_before", z)
+    far_load = np.where(distance > 1, invalid, z)
+    return {"nearest": base, "common_target": 0.07 * progress, "successful_load": 0.25 * successful, "blocked": -0.01 * blocked, "far_load": -0.005 * far_load}

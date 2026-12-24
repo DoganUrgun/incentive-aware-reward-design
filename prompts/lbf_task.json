@@ -1,0 +1,452 @@
+{
+  "actions": [
+    "NONE",
+    "NORTH",
+    "SOUTH",
+    "WEST",
+    "EAST",
+    "LOAD"
+  ],
+  "clip_abs": 1.0,
+  "feature_schema": {
+    "distance_to_joint_target": "Per-agent Manhattan distance to the common minimax target; zero if none.",
+    "event_invalid_cooking_start": "An attributed native cooking start whose ingredient multiset is not an exact positive-value required recipe.",
+    "event_premature_cooking_start": "An attributed native cooking start with an incomplete but extendable required recipe.",
+    "event_valid_cooking_start": "An attributed native cooking start whose ingredient multiset is an exact positive-value required recipe.",
+    "faced_pot_*": "Pot currently faced by each chef; pot_present distinguishes a non-pot tile. Recipe validity follows positive native required-order value, not a global three-onion rule.",
+    "food_j_*": "Fixed initial food slot j: presence, native coordinates/level, per-agent Manhattan distance and adjacency. Slots remain stable after collection; gate distance terms by active.",
+    "held_soup_*": "Per-agent held-soup ingredient counts, readiness, exact required-order validity, completion feasibility and native recipe value.",
+    "joint_target_distance": "Minimum over active foods of the maximum agent Manhattan distance to that food; zero if none.",
+    "joint_target_id": "Active food minimizing maximum team Manhattan distance, ties by fixed slot; -1 if none.",
+    "nearest_food_id": "Nearest active fixed food slot per agent; -1 if none.",
+    "partner_target_alignment": "One when both agents' nearest-food IDs agree and food remains; descriptive, not proof of optimal coordination.",
+    "position_x/position_y": "Per-agent native coordinates; Overcooked x/y, LBF column/row.",
+    "pot_j_*": "Fixed sorted pot slot j; team state replicated for both agents. Includes counts, idle/cooking/ready, ingredient capacity, exact-order validity and missing ingredients.",
+    "potential_before/potential_after": "Negative normalized nearest-target distance; negative per-agent scalar.",
+    "state_suffixes": "State features use explicit _before/_after suffixes; event features identify the observed transition."
+  },
+  "fixture": {
+    "action": [
+      0.0,
+      0.0
+    ],
+    "active_food_count_after": [
+      3.0,
+      3.0
+    ],
+    "active_food_count_before": [
+      3.0,
+      3.0
+    ],
+    "adjacent_food": [
+      0.0,
+      0.0
+    ],
+    "blocked_move": [
+      0.0,
+      0.0
+    ],
+    "distance_after": [
+      2.0,
+      2.0
+    ],
+    "distance_before": [
+      2.0,
+      2.0
+    ],
+    "distance_progress": [
+      0.0,
+      0.0
+    ],
+    "distance_to_joint_target_after": [
+      8.0,
+      2.0
+    ],
+    "distance_to_joint_target_before": [
+      8.0,
+      2.0
+    ],
+    "event_successful_load": [
+      0.0,
+      0.0
+    ],
+    "food_0_active_after": [
+      1.0,
+      1.0
+    ],
+    "food_0_active_before": [
+      1.0,
+      1.0
+    ],
+    "food_0_adjacent_after": [
+      0.0,
+      0.0
+    ],
+    "food_0_adjacent_before": [
+      0.0,
+      0.0
+    ],
+    "food_0_both_adjacent_after": [
+      0.0,
+      0.0
+    ],
+    "food_0_both_adjacent_before": [
+      0.0,
+      0.0
+    ],
+    "food_0_distance_after": [
+      8.0,
+      2.0
+    ],
+    "food_0_distance_before": [
+      8.0,
+      2.0
+    ],
+    "food_0_level_after": [
+      2.0,
+      2.0
+    ],
+    "food_0_level_before": [
+      2.0,
+      2.0
+    ],
+    "food_0_x_after": [
+      2.0,
+      2.0
+    ],
+    "food_0_x_before": [
+      2.0,
+      2.0
+    ],
+    "food_0_y_after": [
+      1.0,
+      1.0
+    ],
+    "food_0_y_before": [
+      1.0,
+      1.0
+    ],
+    "food_1_active_after": [
+      1.0,
+      1.0
+    ],
+    "food_1_active_before": [
+      1.0,
+      1.0
+    ],
+    "food_1_adjacent_after": [
+      0.0,
+      0.0
+    ],
+    "food_1_adjacent_before": [
+      0.0,
+      0.0
+    ],
+    "food_1_both_adjacent_after": [
+      0.0,
+      0.0
+    ],
+    "food_1_both_adjacent_before": [
+      0.0,
+      0.0
+    ],
+    "food_1_distance_after": [
+      4.0,
+      8.0
+    ],
+    "food_1_distance_before": [
+      4.0,
+      8.0
+    ],
+    "food_1_level_after": [
+      2.0,
+      2.0
+    ],
+    "food_1_level_before": [
+      2.0,
+      2.0
+    ],
+    "food_1_x_after": [
+      8.0,
+      8.0
+    ],
+    "food_1_x_before": [
+      8.0,
+      8.0
+    ],
+    "food_1_y_after": [
+      5.0,
+      5.0
+    ],
+    "food_1_y_before": [
+      5.0,
+      5.0
+    ],
+    "food_2_active_after": [
+      1.0,
+      1.0
+    ],
+    "food_2_active_before": [
+      1.0,
+      1.0
+    ],
+    "food_2_adjacent_after": [
+      0.0,
+      0.0
+    ],
+    "food_2_adjacent_before": [
+      0.0,
+      0.0
+    ],
+    "food_2_both_adjacent_after": [
+      0.0,
+      0.0
+    ],
+    "food_2_both_adjacent_before": [
+      0.0,
+      0.0
+    ],
+    "food_2_distance_after": [
+      2.0,
+      8.0
+    ],
+    "food_2_distance_before": [
+      2.0,
+      8.0
+    ],
+    "food_2_level_after": [
+      2.0,
+      2.0
+    ],
+    "food_2_level_before": [
+      2.0,
+      2.0
+    ],
+    "food_2_x_after": [
+      6.0,
+      6.0
+    ],
+    "food_2_x_before": [
+      6.0,
+      6.0
+    ],
+    "food_2_y_after": [
+      7.0,
+      7.0
+    ],
+    "food_2_y_before": [
+      7.0,
+      7.0
+    ],
+    "food_collected": [
+      0.0,
+      0.0
+    ],
+    "food_remaining": [
+      3.0,
+      3.0
+    ],
+    "horizon_after": [
+      50.0,
+      50.0
+    ],
+    "horizon_before": [
+      50.0,
+      50.0
+    ],
+    "idle": [
+      1.0,
+      1.0
+    ],
+    "invalid_load": [
+      0.0,
+      0.0
+    ],
+    "joint_load": [
+      0.0,
+      0.0
+    ],
+    "joint_target_cost_after": [
+      10.0,
+      10.0
+    ],
+    "joint_target_cost_before": [
+      10.0,
+      10.0
+    ],
+    "joint_target_distance_after": [
+      8.0,
+      8.0
+    ],
+    "joint_target_distance_before": [
+      8.0,
+      8.0
+    ],
+    "joint_target_id_after": [
+      0.0,
+      0.0
+    ],
+    "joint_target_id_before": [
+      0.0,
+      0.0
+    ],
+    "joint_target_progress": [
+      0.0,
+      0.0
+    ],
+    "load_attempt": [
+      0.0,
+      0.0
+    ],
+    "native_shaping": [
+      0.0,
+      0.0
+    ],
+    "nearest_food_distance_after": [
+      2.0,
+      2.0
+    ],
+    "nearest_food_distance_before": [
+      2.0,
+      2.0
+    ],
+    "nearest_food_id_after": [
+      2.0,
+      0.0
+    ],
+    "nearest_food_id_before": [
+      2.0,
+      0.0
+    ],
+    "nearest_food_progress": [
+      0.0,
+      0.0
+    ],
+    "next_distance": [
+      2.0,
+      2.0
+    ],
+    "partner_distance_after": [
+      6.0,
+      6.0
+    ],
+    "partner_distance_before": [
+      6.0,
+      6.0
+    ],
+    "partner_ready_at_joint_target_after": [
+      0.0,
+      0.0
+    ],
+    "partner_ready_at_joint_target_before": [
+      0.0,
+      0.0
+    ],
+    "partner_target_alignment_after": [
+      0.0,
+      0.0
+    ],
+    "partner_target_alignment_before": [
+      0.0,
+      0.0
+    ],
+    "player_level_after": [
+      1.0,
+      1.0
+    ],
+    "player_level_before": [
+      1.0,
+      1.0
+    ],
+    "position_x_after": [
+      5.0,
+      3.0
+    ],
+    "position_x_before": [
+      5.0,
+      3.0
+    ],
+    "position_y_after": [
+      6.0,
+      2.0
+    ],
+    "position_y_before": [
+      6.0,
+      2.0
+    ],
+    "positions_after_coordinate_0": [
+      6.0,
+      2.0
+    ],
+    "positions_after_coordinate_1": [
+      5.0,
+      3.0
+    ],
+    "positions_before_coordinate_0": [
+      6.0,
+      2.0
+    ],
+    "positions_before_coordinate_1": [
+      5.0,
+      3.0
+    ],
+    "potential_after": [
+      -0.1111111119389534,
+      -0.1111111119389534
+    ],
+    "potential_before": [
+      -0.1111111119389534,
+      -0.1111111119389534
+    ],
+    "previous_distance": [
+      2.0,
+      2.0
+    ],
+    "progress": [
+      0.0,
+      0.0
+    ],
+    "success": [
+      0.0,
+      0.0
+    ],
+    "successful_load": [
+      0.0,
+      0.0
+    ],
+    "target_disagreement_after": [
+      1.0,
+      1.0
+    ],
+    "target_disagreement_before": [
+      1.0,
+      1.0
+    ],
+    "task_reward": [
+      0.0,
+      0.0
+    ],
+    "time_remaining_after": [
+      49.0,
+      49.0
+    ],
+    "time_remaining_before": [
+      50.0,
+      50.0
+    ],
+    "timestep_after": [
+      1.0,
+      1.0
+    ],
+    "timestep_before": [
+      0.0,
+      0.0
+    ]
+  },
+  "horizon": 50,
+  "learner": "shared actor; per-agent centralized values, GAE, and actor advantages",
+  "n_agents": 2,
+  "objective": "native task return; shaping is logged separately",
+  "reward_contract": "Define candidate_shaping(features,n_agents), returning 1..12 fixed named additive per-agent vectors. Use safe features.get(name,np.zeros(n_agents)). Straight-line NumPy expressions and optional if/else; no imports, loops, helpers, mutation, I/O, memory or randomness. Return shaping only: the wrapper adds native task reward/2 per agent and clips shaping to the common bound.",
+  "task": "lbf_10x10_3food"
+}

@@ -1,0 +1,18 @@
+{
+  "method": "modern-model Eureka-pattern adaptation",
+  "ordinary_feedback": "{ordinary_feedback}",
+  "parent_development_outcome": "{parent_development_outcome}",
+  "parent_reward": "{parent_reward}",
+  "protocol": {
+    "history": false,
+    "model": "{model}",
+    "ordinary_feedback_rows_truncated": false,
+    "reasoning_context": "current_turn",
+    "reasoning_effort": "high",
+    "single_candidate_output": true,
+    "tools": []
+  },
+  "sibling_development_outcomes": "{sibling_development_outcomes}",
+  "source": "{source}",
+  "task": "{task}"
+}

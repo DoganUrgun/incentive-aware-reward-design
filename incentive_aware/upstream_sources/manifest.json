@@ -1,0 +1,64 @@
+{
+  "purpose": "Native simulator source supplied as common text context to every reward-search condition; not imported as simulator code",
+  "packages": {
+    "overcooked-ai": {
+      "version": "1.1.0",
+      "project": "https://github.com/HumanCompatibleAI/overcooked_ai",
+      "license": "MIT"
+    },
+    "lbforaging": {
+      "version": "2.0.0",
+      "project": "https://github.com/semitable/lb-foraging",
+      "license": "MIT"
+    }
+  },
+  "native_source_files": 3,
+  "files": [
+    {
+      "path": "incentive_aware/upstream_sources/lbforaging/foraging/environment.py",
+      "bytes": 26137,
+      "sha256": "df3fc3564433602ceb955b1522b8b8f1264dccfb666ec54362124bd2fe85c6f8",
+      "kind": "native_source",
+      "distribution": "lbforaging",
+      "original_module": "lbforaging/foraging/environment.py",
+      "byte_identical_to_recorded_source": true
+    },
+    {
+      "path": "incentive_aware/upstream_sources/licenses/lbforaging/LICENSE",
+      "bytes": 1077,
+      "sha256": "fb948ce23f544d046c159eafb28b388a7d4a58a7e671030aa6d4c08acca95935",
+      "kind": "license"
+    },
+    {
+      "path": "incentive_aware/upstream_sources/licenses/overcooked_ai/LICENSE",
+      "bytes": 1087,
+      "sha256": "de7aa11b67dfbce77c97fc7e6003930c45473243391915c06f938bb59e8102e3",
+      "kind": "license"
+    },
+    {
+      "path": "incentive_aware/upstream_sources/overcooked_ai_py/mdp/actions.py",
+      "bytes": 3965,
+      "sha256": "0ff8307289467c9a5da50bc2b38ac944ae26b91a9207fa2db9a41fbb5dec3ae7",
+      "kind": "native_source",
+      "distribution": "overcooked_ai",
+      "original_module": "overcooked_ai_py/mdp/actions.py",
+      "byte_identical_to_recorded_source": true
+    },
+    {
+      "path": "incentive_aware/upstream_sources/overcooked_ai_py/mdp/overcooked_mdp.py",
+      "bytes": 113301,
+      "sha256": "71dc8c3f4c261021d423b52e7488db2a84dca01b18f61f21cc90a529556878cc",
+      "kind": "native_source",
+      "distribution": "overcooked_ai",
+      "original_module": "overcooked_ai_py/mdp/overcooked_mdp.py",
+      "byte_identical_to_recorded_source": true
+    },
+    {
+      "path": "incentive_aware/upstream_sources/README.md",
+      "bytes": 339,
+      "sha256": "9819feb12cd1005b257a0c1b9de8504e67e3f96ea4ec42600a7adf2a44380203",
+      "kind": "documentation"
+    }
+  ],
+  "manifest_self_hash_excluded": true
+}

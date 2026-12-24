@@ -1,0 +1,122 @@
+{
+  "description": "Forced Coordination at B and 2B.",
+  "evaluation": {
+    "checkpoints": [
+      200,
+      400
+    ],
+    "episodes": 30,
+    "seed_base": 20261116,
+    "seed_multiplier": 1000
+  },
+  "methods": {
+    "native_only": {
+      "reward": "rewards/fc/native_only.py",
+      "source_sha256": "5b32421b86d29a2fa589446d91ffe7133c519b4bfe4c48344a6bba9d160e1ad1"
+    },
+    "manual": {
+      "reward": "rewards/fc/manual.py",
+      "source_sha256": "ec16a42e2d98cb6ebd7a6c10c6f3e8a761f8466abb402bbec09ec47fac887efc"
+    },
+    "eureka_pattern_1": {
+      "reward": "rewards/fc/eureka_pattern_1.py",
+      "source_sha256": "4f05e4d7d01bcea5492e212b414098945285b3926cfeaae026fd89e65c156af6",
+      "selected": "r2_c2"
+    },
+    "eureka_pattern_2": {
+      "reward": "rewards/fc/eureka_pattern_2.py",
+      "source_sha256": "58ec627e7d3c3ee2cf390ab897db4ca4676de97a88ea6899a521a999c302e7df",
+      "selected": "r2_c0"
+    },
+    "eureka_pattern_3": {
+      "reward": "rewards/fc/eureka_pattern_3.py",
+      "source_sha256": "ee08e8f1323664e0eaf3a63e2b2346ddb53bcc9dffbd5963868b7d48aed950d3",
+      "selected": "r2_c2"
+    },
+    "agent_ordinary_1": {
+      "reward": "rewards/fc/agent_ordinary_1.py",
+      "source_sha256": "b29a3fa2fdd4b6faa5496ff367de28d1de7d47a919de264d11626c6a312397aa",
+      "selected": "r1_c0"
+    },
+    "agent_ordinary_2": {
+      "reward": "rewards/fc/agent_ordinary_2.py",
+      "source_sha256": "f111e0190908466a1a3af80b5366a3ae44dab1984f9551403560fbad18302166",
+      "selected": "r1_c0"
+    },
+    "agent_ordinary_3": {
+      "reward": "rewards/fc/agent_ordinary_3.py",
+      "source_sha256": "d46391651471cd506f5796570ae2e34c1ee5aec3d820445ef32c282771fd1d00",
+      "selected": "r2_c1"
+    },
+    "agent_incentive_1": {
+      "reward": "rewards/fc/agent_incentive_1.py",
+      "source_sha256": "c09bfffca0d15465db785cf3d74fafaf37be057c60e40699e9c008e55d19e6bd",
+      "selected": "r1_c0"
+    },
+    "agent_incentive_2": {
+      "reward": "rewards/fc/agent_incentive_2.py",
+      "source_sha256": "9eb3bfaa27e33e84f6f20392bc5f0a37a4730b564e322f3c22b96cb430a316be",
+      "selected": "r2_c1"
+    },
+    "agent_incentive_3": {
+      "reward": "rewards/fc/agent_incentive_3.py",
+      "source_sha256": "9d583130ccf67ab1e0422d4cad3e0a838f4b1830d1beceb37a562d9417663e1e",
+      "selected": "r2_c1"
+    }
+  },
+  "schema_version": 1,
+  "seeds": [
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719
+  ],
+  "study_id": "fc",
+  "task": "forced_coordination",
+  "training": {
+    "clip_eps": 0.2,
+    "ent_coef": 0.01,
+    "eval_deterministic": false,
+    "eval_episodes": 5,
+    "eval_every": 20,
+    "final_eval_episodes": 30,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "hidden_layers": 2,
+    "hidden_size": 128,
+    "horizon": 400,
+    "iterations": 400,
+    "lbf_food_count": 0,
+    "lbf_food_level": 0,
+    "lbf_grid_size": 0,
+    "lbf_player_level": 0,
+    "lbf_sight": 0,
+    "learner_mode": "individual",
+    "lr_actor": 0.0003,
+    "lr_critic": 0.0003,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 256,
+    "n_envs": 8,
+    "normalize_adv": true,
+    "prefer_cuda": false,
+    "record_snapshots": false,
+    "rollout_len": 256,
+    "save_every": 200,
+    "shaping_clip": 0.0,
+    "split": "final",
+    "target_kl": 0.02,
+    "task": "forced_coordination",
+    "torch_deterministic": false,
+    "torch_threads": 1,
+    "update_epochs": 4,
+    "vec_mode": "subproc",
+    "vf_clip_eps": 0.2,
+    "vf_coef": 0.5
+  }
+}

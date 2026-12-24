@@ -1,0 +1,21 @@
+forced_coordination_condition,training_seed,shared_credit_return,acting_chef_only_return
+"Manual, individual returns",170,27.333333333333332,1.3333333333333333
+"Manual, individual returns",171,78.66666666666667,0.0
+"Manual, individual returns",172,43.333333333333336,0.0
+"Manual, individual returns",173,112.0,0.0
+"Manual, individual returns",174,66.66666666666667,0.6666666666666666
+"Selected reward, individual returns, dish cost on",70,96.66666412353516,0.0
+"Selected reward, individual returns, dish cost on",71,41.33333206176758,0.0
+"Selected reward, individual returns, dish cost on",72,60.0,0.0
+"Selected reward, individual returns, dish cost on",73,72.66666412353516,0.0
+"Selected reward, individual returns, dish cost on",74,70.0,2.0
+"Selected reward, individual returns, dish cost off",70,74.0,0.0
+"Selected reward, individual returns, dish cost off",71,104.66666412353516,0.0
+"Selected reward, individual returns, dish cost off",72,52.66666793823242,0.0
+"Selected reward, individual returns, dish cost off",73,114.66666412353516,0.0
+"Selected reward, individual returns, dish cost off",74,71.33333587646484,0.0
+"Selected reward, team returns, dish cost on",70,82.66666412353516,82.66666412353516
+"Selected reward, team returns, dish cost on",71,26.66666603088379,26.66666603088379
+"Selected reward, team returns, dish cost on",72,82.0,82.0
+"Selected reward, team returns, dish cost on",73,65.33333587646484,65.33333587646484
+"Selected reward, team returns, dish cost on",74,84.0,84.0

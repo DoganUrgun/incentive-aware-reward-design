@@ -1,0 +1,16 @@
+runs/
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.pt
+.ipynb_checkpoints/
+.mplconfig/
+results/figure3/results_overview.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

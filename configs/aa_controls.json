@@ -1,0 +1,122 @@
+{
+  "description": "Asymmetric Advantages with the initial diagnostics and knowledge-based manual control, B only.",
+  "evaluation": {
+    "checkpoints": [
+      200
+    ],
+    "episodes": 30,
+    "seed_base": 20761116,
+    "seed_multiplier": 100
+  },
+  "methods": {
+    "native_only": {
+      "reward": "rewards/aa/native_only.py",
+      "source_sha256": "5b32421b86d29a2fa589446d91ffe7133c519b4bfe4c48344a6bba9d160e1ad1"
+    },
+    "manual": {
+      "reward": "rewards/aa/manual.py",
+      "source_sha256": "ec16a42e2d98cb6ebd7a6c10c6f3e8a761f8466abb402bbec09ec47fac887efc"
+    },
+    "eureka_pattern_1": {
+      "reward": "rewards/aa/eureka_pattern_1.py",
+      "source_sha256": "b912ea3ed62d066d66f0c55631ad69216867ab27e716fae8207affed77631c79",
+      "selected": "r2_c0"
+    },
+    "eureka_pattern_2": {
+      "reward": "rewards/aa/eureka_pattern_2.py",
+      "source_sha256": "a5913bef7531c3660e616e092a6aff72cfe60b1c182f5998fa4bf588742f77ba",
+      "selected": "r2_c1"
+    },
+    "eureka_pattern_3": {
+      "reward": "rewards/aa/eureka_pattern_3.py",
+      "source_sha256": "7c44267cb20a81e3d438f6ca1bc189c5728ab8aca539e02803f45462fd43880b",
+      "selected": "r2_c1"
+    },
+    "agent_ordinary_1": {
+      "reward": "rewards/aa/agent_ordinary_1.py",
+      "source_sha256": "484fa0f56a2bc9db265335905231d495d6041a8eb4e2045830b80533749cd1aa",
+      "selected": "r1_c1"
+    },
+    "agent_ordinary_2": {
+      "reward": "rewards/aa/agent_ordinary_2.py",
+      "source_sha256": "065cfd4b13a5c999fcacf4f2798b029a833b3735d38adc7390def4ba822928d8",
+      "selected": "r1_c1"
+    },
+    "agent_ordinary_3": {
+      "reward": "rewards/aa/agent_ordinary_3.py",
+      "source_sha256": "128ddc20ef746b70f7b26e55342b44e08559f11fba0bf1e22acfbaa2ed687af9",
+      "selected": "r2_c0"
+    },
+    "agent_incentive_1": {
+      "reward": "rewards/aa/initial_agent_incentive_1.py",
+      "source_sha256": "4947b364c1d49933bf5fd19c0ad74e8fbdd0a5b1a9370e086473d241719bfe0c"
+    },
+    "agent_incentive_2": {
+      "reward": "rewards/aa/initial_agent_incentive_2.py",
+      "source_sha256": "74631392abbe50ee16654ab83d663e3caa69a8ca29806670311ff80896478b5d"
+    },
+    "agent_incentive_3": {
+      "reward": "rewards/aa/initial_agent_incentive_3.py",
+      "source_sha256": "47f99a44e5bde000511d6e283cc103134c74090e042e49900a672e6ec907e7cd"
+    },
+    "manual_diagnostic": {
+      "reward": "rewards/aa/manual_diagnostic.py",
+      "source_sha256": "9432c197b8c63491c089fa85cb3ec33f5b5ab77e1f21a472452e40ba2b147721"
+    }
+  },
+  "schema_version": 1,
+  "seeds": [
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279
+  ],
+  "study_id": "aa_controls",
+  "task": "asymmetric_advantages",
+  "training": {
+    "clip_eps": 0.2,
+    "ent_coef": 0.01,
+    "eval_deterministic": false,
+    "eval_episodes": 5,
+    "eval_every": 20,
+    "final_eval_episodes": 30,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "hidden_layers": 2,
+    "hidden_size": 128,
+    "horizon": 400,
+    "iterations": 200,
+    "lbf_food_count": 0,
+    "lbf_food_level": 0,
+    "lbf_grid_size": 0,
+    "lbf_player_level": 0,
+    "lbf_sight": 0,
+    "learner_mode": "individual",
+    "lr_actor": 0.0003,
+    "lr_critic": 0.0003,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 256,
+    "n_envs": 8,
+    "normalize_adv": true,
+    "prefer_cuda": false,
+    "record_snapshots": false,
+    "rollout_len": 256,
+    "save_every": 0,
+    "shaping_clip": 0.0,
+    "split": "final",
+    "target_kl": 0.02,
+    "task": "asymmetric_advantages",
+    "torch_deterministic": false,
+    "torch_threads": 1,
+    "update_epochs": 4,
+    "vec_mode": "subproc",
+    "vf_clip_eps": 0.2,
+    "vf_coef": 0.5
+  }
+}

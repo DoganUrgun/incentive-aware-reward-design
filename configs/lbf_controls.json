@@ -1,0 +1,122 @@
+{
+  "description": "Level-Based Foraging with the initial diagnostics and knowledge-based manual control, B only.",
+  "evaluation": {
+    "checkpoints": [
+      200
+    ],
+    "episodes": 30,
+    "seed_base": 20261116,
+    "seed_multiplier": 1000
+  },
+  "methods": {
+    "native_only": {
+      "reward": "rewards/lbf/native_only.py",
+      "source_sha256": "5b32421b86d29a2fa589446d91ffe7133c519b4bfe4c48344a6bba9d160e1ad1"
+    },
+    "manual": {
+      "reward": "rewards/lbf/manual.py",
+      "source_sha256": "143b316a92785da07948d97fd5c11d21836ef814b54395b9334a5de6f2755456"
+    },
+    "eureka_pattern_1": {
+      "reward": "rewards/lbf/eureka_pattern_1.py",
+      "source_sha256": "75457d2198d520e088a77c332cde2eb7ed1c61794a042321015b9fa7c275779f",
+      "selected": "r1_c0"
+    },
+    "eureka_pattern_2": {
+      "reward": "rewards/lbf/eureka_pattern_2.py",
+      "source_sha256": "af6fc8c6b0c2d6b4788da0c118fc059f6c4a16bec06ca326aa22c85e0ff1d94d",
+      "selected": "r1_c2"
+    },
+    "eureka_pattern_3": {
+      "reward": "rewards/lbf/eureka_pattern_3.py",
+      "source_sha256": "a33fb65138b51606405462cff3538e23fee1fe2371286c6365a4b789a2fffe5d",
+      "selected": "r1_c1"
+    },
+    "agent_ordinary_1": {
+      "reward": "rewards/lbf/manual.py",
+      "source_sha256": "143b316a92785da07948d97fd5c11d21836ef814b54395b9334a5de6f2755456",
+      "selected": "manual"
+    },
+    "agent_ordinary_2": {
+      "reward": "rewards/lbf/agent_ordinary_2.py",
+      "source_sha256": "1f05642bf15a002bde6bce1710e9c2b21b7efe3a9d544381fce83362da538640",
+      "selected": "r1_c1"
+    },
+    "agent_ordinary_3": {
+      "reward": "rewards/lbf/agent_ordinary_3.py",
+      "source_sha256": "e85416f21dabe78395a4e29d8e22e24b8251e57938c55baf08a75fa316fe6f7c",
+      "selected": "r1_c0"
+    },
+    "agent_incentive_1": {
+      "reward": "rewards/lbf/initial_agent_incentive_1.py",
+      "source_sha256": "e50db3ee15f69dd78da66942223c6dc30e87bb83d46dcdd7cf9bfd69cb61ab27"
+    },
+    "agent_incentive_2": {
+      "reward": "rewards/lbf/initial_agent_incentive_2.py",
+      "source_sha256": "9638957eeca00d0d55ecefc93ef324c3eb3e822282561def403d5da3f7ce9e0c"
+    },
+    "agent_incentive_3": {
+      "reward": "rewards/lbf/initial_agent_incentive_3.py",
+      "source_sha256": "bdd1ffec0170eb0250f7d296f3baf613a102c2a2d84a3c04083200e68a401c59"
+    },
+    "manual_diagnostic": {
+      "reward": "rewards/lbf/manual_diagnostic.py",
+      "source_sha256": "4382184aa1320385e7a70c4da5d94b14fd800b07eb1e6f45a452ef5bba0b6ef1"
+    }
+  },
+  "schema_version": 1,
+  "seeds": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "study_id": "lbf_controls",
+  "task": "lbf_10x10_3food",
+  "training": {
+    "clip_eps": 0.2,
+    "ent_coef": 0.01,
+    "eval_deterministic": false,
+    "eval_episodes": 5,
+    "eval_every": 20,
+    "final_eval_episodes": 30,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "hidden_layers": 2,
+    "hidden_size": 128,
+    "horizon": 50,
+    "iterations": 200,
+    "lbf_food_count": 0,
+    "lbf_food_level": 0,
+    "lbf_grid_size": 0,
+    "lbf_player_level": 0,
+    "lbf_sight": 0,
+    "learner_mode": "individual",
+    "lr_actor": 0.0003,
+    "lr_critic": 0.0003,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 256,
+    "n_envs": 8,
+    "normalize_adv": true,
+    "prefer_cuda": false,
+    "record_snapshots": false,
+    "rollout_len": 256,
+    "save_every": 0,
+    "shaping_clip": 0.0,
+    "split": "final",
+    "target_kl": 0.02,
+    "task": "lbf_10x10_3food",
+    "torch_deterministic": false,
+    "torch_threads": 1,
+    "update_epochs": 4,
+    "vec_mode": "subproc",
+    "vf_clip_eps": 0.2,
+    "vf_coef": 0.5
+  }
+}

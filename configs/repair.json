@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "study_id": "repair",
+  "task": "forced_coordination",
+  "description": "Forced Coordination illustration on development seed 0, B only.",
+  "methods": {
+    "initial": {
+      "reward": "rewards/credit/private.py",
+      "source_sha256": "e01879813e6ec05a0de0af8b8789e9c8344acb510e4a40437a3ae3696a633986"
+    },
+    "r1_c0": {
+      "reward": "rewards/repair/r1_c0.py",
+      "source_sha256": "4e02e146a24c8bb9eb0e2fbaf8be22bcfcdd4aed25509805a9dad55be3909266"
+    },
+    "r1_c1": {
+      "reward": "rewards/repair/r1_c1.py",
+      "source_sha256": "84a931f14b588305e32253b93fc3ca50df7dc1b8ffb7bb71eaae21d2841ec909"
+    },
+    "r2_c0": {
+      "reward": "rewards/repair/r2_c0.py",
+      "source_sha256": "ea5fe8b7c7dc50ae98ccb1f382206fe700a2b80c4c5449633e4b09a69eaa2801"
+    },
+    "r2_c1": {
+      "reward": "rewards/credit/shared_on.py",
+      "source_sha256": "2ee106cc225da8812845cec72237949fdf7038d96773834c118e7e6aca490a7d"
+    }
+  },
+  "seeds": [
+    0
+  ],
+  "training": {
+    "clip_eps": 0.2,
+    "ent_coef": 0.01,
+    "eval_deterministic": false,
+    "eval_episodes": 5,
+    "eval_every": 20,
+    "final_eval_episodes": 30,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "hidden_layers": 2,
+    "hidden_size": 128,
+    "horizon": 400,
+    "iterations": 200,
+    "lbf_food_count": 0,
+    "lbf_food_level": 0,
+    "lbf_grid_size": 0,
+    "lbf_player_level": 0,
+    "lbf_sight": 0,
+    "learner_mode": "individual",
+    "lr_actor": 0.0003,
+    "lr_critic": 0.0003,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 256,
+    "n_envs": 8,
+    "normalize_adv": true,
+    "prefer_cuda": false,
+    "record_snapshots": true,
+    "rollout_len": 256,
+    "save_every": 0,
+    "shaping_clip": 0.0,
+    "split": "development",
+    "target_kl": 0.02,
+    "task": "forced_coordination",
+    "torch_deterministic": false,
+    "torch_threads": 1,
+    "update_epochs": 4,
+    "vec_mode": "subproc",
+    "vf_clip_eps": 0.2,
+    "vf_coef": 0.5
+  },
+  "evaluation": {
+    "episodes": 30,
+    "seed_base": 20261116,
+    "seed_multiplier": 1000,
+    "checkpoints": [
+      200
+    ]
+  }
+}

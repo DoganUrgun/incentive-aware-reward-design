@@ -1,0 +1,31 @@
+task,condition,quantity,mean,sd,sd_across,programs,seeds_per_program,budget,update,transitions,episodes_per_policy
+Asymmetric Advantages,Agent with module + fixed credit rules,task return,380.44444444444446,17.931020090376396,search means,3,10,B,200,409600,30
+Asymmetric Advantages,Agent with module + fixed credit rules,task return,438.1333333333333,7.571877794400398,search means,3,10,2B,400,819200,30
+Asymmetric Advantages,Agent without module,task return,375.68888888888887,9.700477269663553,search means,3,10,B,200,409600,30
+Asymmetric Advantages,Agent without module,task return,429.15555555555557,1.9508782447723392,search means,3,10,2B,400,819200,30
+Asymmetric Advantages,Eureka pattern,task return,296.7555555555556,57.08696419920648,search means,3,10,B,200,409600,30
+Asymmetric Advantages,Eureka pattern,task return,387.66666666666663,31.81327465767152,search means,3,10,2B,400,819200,30
+Asymmetric Advantages,Manual,task return,193.8,129.65368877261332,policy seeds,1,10,B,200,409600,30
+Asymmetric Advantages,Manual,task return,418.4,10.409871857941647,policy seeds,1,10,2B,400,819200,30
+Asymmetric Advantages,Task only,task return,15.8,44.47115863812505,policy seeds,1,10,B,200,409600,30
+Asymmetric Advantages,Task only,task return,65.93333333333334,106.35391650313379,policy seeds,1,10,2B,400,819200,30
+Forced Coordination,Agent with module,task return,92.62222222222222,15.317431367683803,search means,3,10,B,200,409600,30
+Forced Coordination,Agent with module,task return,168.82222222222222,12.752399919376112,search means,3,10,2B,400,819200,30
+Forced Coordination,Agent without module,task return,86.6,14.184185246643919,search means,3,10,B,200,409600,30
+Forced Coordination,Agent without module,task return,166.53333333333333,1.5719768163402101,search means,3,10,2B,400,819200,30
+Forced Coordination,Eureka pattern,task return,61.17777777777778,13.734681702954802,search means,3,10,B,200,409600,30
+Forced Coordination,Eureka pattern,task return,157.51111111111112,2.565006678209487,search means,3,10,2B,400,819200,30
+Forced Coordination,Manual,task return,51.666666666666664,39.462124363232896,policy seeds,1,10,B,200,409600,30
+Forced Coordination,Manual,task return,155.06666666666666,28.35611284718815,policy seeds,1,10,2B,400,819200,30
+Forced Coordination,Task only,task return,0.0,0.0,policy seeds,1,10,B,200,409600,30
+Forced Coordination,Task only,task return,0.0,0.0,policy seeds,1,10,2B,400,819200,30
+Level-Based Foraging,Agent with module,task return,0.8118518760469224,0.05104262874823001,search means,3,10,B,200,409600,30
+Level-Based Foraging,Agent with module,task return,0.9070370640688472,0.04871602580530732,search means,3,10,2B,400,819200,30
+Level-Based Foraging,Agent without module,task return,0.7855555789669354,0.06882613834428349,search means,3,10,B,200,409600,30
+Level-Based Foraging,Agent without module,task return,0.8833333596587182,0.05143616597337364,search means,3,10,2B,400,819200,30
+Level-Based Foraging,Eureka pattern,task return,0.7985185423162249,0.007143445221034206,search means,3,10,B,200,409600,30
+Level-Based Foraging,Eureka pattern,task return,0.8977778045336405,0.014444444874922469,search means,3,10,2B,400,819200,30
+Level-Based Foraging,Manual,task return,0.7377777997652689,0.17475831371546224,policy seeds,1,10,B,200,409600,30
+Level-Based Foraging,Manual,task return,0.8288889135917028,0.1058248707715565,policy seeds,1,10,2B,400,819200,30
+Level-Based Foraging,Task only,task return,0.7033333542943001,0.2744766894476336,policy seeds,1,10,B,200,409600,30
+Level-Based Foraging,Task only,task return,0.8766666927933693,0.13990492975475413,policy seeds,1,10,2B,400,819200,30

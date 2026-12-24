@@ -1,0 +1,5 @@
+* text=auto eol=lf
+rewards/** -text
+incentive_aware/upstream_sources/** -text
+*.png binary
+*.pdf binary
